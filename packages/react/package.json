@@ -1,6 +1,6 @@
 {
   "name": "@opdicom/react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React wrapper for the <opdicom-viewer> DICOM viewer Web Component.",
   "license": "MIT",
   "type": "module",
@@ -11,7 +11,10 @@
       "default": "./src/index.tsx"
     }
   },
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "publishConfig": {
     "exports": {
       ".": {
@@ -35,5 +38,10 @@
     "react": "^19.0.0",
     "tsup": "^8.5.0"
   },
-  "keywords": ["dicom", "viewer", "react", "web-component"]
+  "keywords": [
+    "dicom",
+    "viewer",
+    "react",
+    "web-component"
+  ]
 }
