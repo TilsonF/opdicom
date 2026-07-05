@@ -1,6 +1,6 @@
 {
   "name": "@opdicom/core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Headless, framework-agnostic DICOM viewer engine built on Cornerstone3D.",
   "license": "MIT",
   "type": "module",
@@ -11,7 +11,10 @@
       "default": "./src/index.ts"
     }
   },
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "publishConfig": {
     "exports": {
       ".": {
@@ -33,5 +36,10 @@
   "devDependencies": {
     "tsup": "^8.5.0"
   },
-  "keywords": ["dicom", "viewer", "cornerstone3d", "medical-imaging"]
+  "keywords": [
+    "dicom",
+    "viewer",
+    "cornerstone3d",
+    "medical-imaging"
+  ]
 }
