@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
-    "react": "^19.0.0",
+    "react": "^19.2.8",
     "tsup": "^8.5.0"
   },
   "keywords": [
